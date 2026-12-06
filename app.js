@@ -1,10 +1,10 @@
-const http = require('http');
+﻿const http = require('http');
 const os = require('os');
 
 // Uygulama bilgileri. Versiyon gecisi icin bu alan degistirilecek.
 const appInfo = {
   name: 'jenkins-cicd-demo',
-  version: "1.0.0"
+  version: "2.0.0"
 };
 
 const PORT = process.env.PORT || 3000;
